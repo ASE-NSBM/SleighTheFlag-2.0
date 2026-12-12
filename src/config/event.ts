@@ -124,6 +124,24 @@ export const organizer = {
   contacts: [] as { name: string; role: string; phone?: string; email?: string }[],
 } as const;
 
+/* ─────────────────────────────── Partner ──────────────────────────────── */
+
+/**
+ * The Official Cybersecurity Partner. The name is always written in full —
+ * "Legion Offensive Security" — and the logo is used exactly as supplied.
+ * `url` and `socials` are empty until Legion confirms the links; the site
+ * simply leaves the buttons out while they are.
+ */
+export const partner = {
+  name: "Legion Offensive Security",
+  title: "Official Cybersecurity Partner",
+  logo: "/legion-logo.png",
+  about: "Legion Offensive Security builds the challenges and runs the CTF platform behind Sleigh The Flag 2.0.",
+  cta: "Follow Legion Offensive Security for cybersecurity training, CTFs, offensive security updates, and community opportunities.",
+  url: "",
+  socials: [] as { label: string; url: string }[],
+} as const;
+
 /* ─────────────────────────────── Sections ─────────────────────────────── */
 
 export interface NavItem {
@@ -259,26 +277,26 @@ export const timeline: { title: string; at: string; note: string; sprite: Sprite
   },
 ];
 
-/** ⚠ PLACEHOLDER — set `reward` once prizes are confirmed (e.g. "LKR 50,000"). */
+/** Cash prizes confirmed by the organisers. */
 export const prizes: { place: string; title: string; reward: string; perks: string[]; tier: "gold" | "silver" | "bronze" }[] = [
   {
     place: "1st",
     title: "Champions",
-    reward: "To be revealed",
+    reward: "LKR 40,000",
     perks: ["Champion trophy", "Winner certificates"],
     tier: "gold",
   },
   {
     place: "2nd",
     title: "1st Runners-up",
-    reward: "To be revealed",
+    reward: "LKR 30,000",
     perks: ["Runner-up trophy", "Certificates"],
     tier: "silver",
   },
   {
     place: "3rd",
     title: "2nd Runners-up",
-    reward: "To be revealed",
+    reward: "LKR 20,000",
     perks: ["Runner-up trophy", "Certificates"],
     tier: "bronze",
   },

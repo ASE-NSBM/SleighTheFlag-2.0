@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Reveal } from "@/components/ui/Reveal";
 import { Sprite } from "@/components/ui/Sprite";
-import { event, nav, organizer } from "@/config/event";
+import { event, nav, organizer, partner } from "@/config/event";
 import { SectionHeading } from "./SectionHeading";
 
 /** The organisers — ASE, NSBM Green University. */
@@ -123,6 +123,45 @@ export function Guild() {
                     </li>
                   ))}
                 </ul>
+              </div>
+            </div>
+          </div>
+        </Reveal>
+
+        <Reveal>
+          <div id="partner" className="px-box px-frost mt-8 scroll-mt-[calc(var(--top-h)+16px)] p-6 sm:p-9">
+            <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:gap-8">
+              <div className="shrink-0 self-start bg-black p-1.5 shadow-[0_0_0_4px_var(--color-berry-600),0_0_0_8px_#04060f,0_8px_0_8px_rgb(0_0_0/0.4)] sm:self-center">
+                <Image
+                  src={partner.logo}
+                  alt={`${partner.name} logo`}
+                  width={200}
+                  height={200}
+                  className="block h-28 w-28 sm:h-36 sm:w-36"
+                  style={{ imageRendering: "auto" }}
+                />
+              </div>
+              <div>
+                <p className="kicker !text-gold-300">
+                  <Sprite name="star" size={16} />
+                  {partner.title}
+                </p>
+                <h3 className="h-card mt-3">{partner.name}</h3>
+                <p className="mt-4 text-snow-200">{partner.about}</p>
+                <p className="mt-2 text-[1.0625rem] leading-normal text-snow-300">{partner.cta}</p>
+                {(partner.url || partner.socials.length > 0) && (
+                  <ul className="mt-5 flex list-none flex-wrap gap-5 p-0">
+                    {[...(partner.url ? [{ label: "Website", url: partner.url }] : []), ...partner.socials].map((link) => (
+                      <li key={link.label}>
+                        <a className="px-btn px-btn-sm" href={link.url} target="_blank" rel="noopener noreferrer">
+                          {link.label}
+                          <Sprite name="link" size={12} />
+                          <span className="sr-only"> (opens in a new tab)</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
             </div>
           </div>
