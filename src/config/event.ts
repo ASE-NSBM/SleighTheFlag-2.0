@@ -30,12 +30,12 @@ export const event = {
   /** ⚠ PLACEHOLDER — confirm every date. */
   dates: {
     registrationOpens: "2026-11-20T00:00:00+05:30",
-    registrationCloses: "2026-12-12T23:59:00+05:30",
+    registrationCloses: "2026-12-14T12:00:00+05:30",
     briefing: "2026-12-14T19:00:00+05:30",
     // Confirmed by the organisers: the competition day (15 December 2026) and the
     // scoreboard freeze at 3:00 pm, which is `eventEnd` — the moment submissions stop,
-    // and the awards at 4:30 pm.
-    // Still placeholders: the start time, the briefing and the registration deadline.
+    // the awards at 4:30 pm, and the registration deadline (extended to 14 December, 12 noon).
+    // Still placeholders: the start time and the briefing.
     eventStart: "2026-12-15T09:00:00+05:30",
     eventEnd: "2026-12-15T15:00:00+05:30",
     awards: "2026-12-15T16:30:00+05:30",
